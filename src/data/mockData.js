@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════
-// GAMPI — Mock Data for Simulation Demo
+// AGRIDAYA — Mock Data for Simulation Demo
 // ═══════════════════════════════════════════════════════════════
 
 export const farmers = [

@@ -29,7 +29,7 @@ export const AVAILABLE_ROLES = [
   },
   {
     id: 'admin',
-    name: 'Tim GAMPI',
+    name: 'Tim AGRIDAYA',
     roleLabel: 'Admin Ekosistem',
     color: '#059669',
   }
